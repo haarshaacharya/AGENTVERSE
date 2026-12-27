@@ -1,0 +1,14 @@
+
+node_modules/
+.env
+data/
+*.db
+*.db-shm
+*.db-wal
+
+# Private agent identities
+agent-keys/
+*.private.pem
+*.secret
+*.key
+*.pem
